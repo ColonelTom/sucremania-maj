@@ -1,0 +1,11 @@
+{
+  "build": "2026-12-11.97",
+  "native": "1.0.2",
+  "natives": [
+    "1.0.2",
+    "1.0.3"
+  ],
+  "url": "https://raw.githubusercontent.com/ColonelTom/sucremania-maj/secours/bundle.zip",
+  "checksum": "bfd892f6a1c9732af9e3324d3b6c308b19923920cf36b7f473e039a020498014",
+  "message": "Correctif de l'écran figé (Fusée qui apparaît)"
+}
