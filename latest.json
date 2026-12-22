@@ -1,0 +1,12 @@
+{
+  "build": "2026-12-22.98",
+  "native": "1.0.2",
+  "natives": [
+    "1.0.2",
+    "1.0.3",
+    "1.0.4"
+  ],
+  "url": "https://raw.githubusercontent.com/ColonelTom/sucremania-maj/secours/bundle.zip",
+  "checksum": "b84781bf7a1e2b4e0ae7046ee96d47a1b87600d7408fe508188786b3ca66e934",
+  "message": "Menu Paramètres réduit pour tenir dans l'écran (croix de fermeture accessible)"
+}
